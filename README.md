@@ -42,7 +42,7 @@ flowchart LR
 
 ## Exemples de livrables
 
-Des livrables types sur un client fictif (revue de l'existant voix, PCA téléphonie) sont disponibles sur [expertiax.com](https://expertiax.com).
+Deux livrables types construits avec cette méthode, sur un client fictif (revue de l'existant voix, PCA téléphonie), sont disponibles sur demande via [expertiax.com](https://expertiax.com).
 
 ## Feuille de route
 
